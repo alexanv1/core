@@ -304,6 +304,9 @@
       }
     },
     "number": {
+      "cook_delay_time": {
+        "name": "Cook Delay time"
+      },
       "alarm_delay": {
         "name": "Alarm delay"
       },
@@ -1016,6 +1019,12 @@
           "working": "Working"
         }
       },
+      "cooking_history": {
+        "name": "Cooking History"
+      },
+      "fault": {
+        "name": "Fault"
+      },
       "methane": {
         "name": "[%key:component::tuya::entity::binary_sensor::methane::name%]"
       },
@@ -1250,7 +1259,9 @@
         "name": "Anion"
       },
       "arm_beep": {
-        "name": "Arm beep"
+        "name": "Arm beep",
+      "pause": {
+        "name": "Pause"
       },
       "auto_clean": {
         "name": "Auto clean"
