@@ -38,7 +38,7 @@ BUTTON_DESCRIPTIONS: Final[tuple[VeSyncButtonEntityDescription, ...]] = (
         key="reset_filter",
         translation_key="reset_filter",
         entity_category=EntityCategory.CONFIG,
-        supported_fn=lambda device: PurifierFeatures.RESET_FILTER in device.features,
+        supported_fn=lambda device: is_purifier(device),
         press_fn=lambda device: device.reset_filter(),
     ),
 )
