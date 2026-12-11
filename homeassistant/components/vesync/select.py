@@ -113,7 +113,6 @@ SELECT_DESCRIPTIONS: list[VeSyncSelectEntityDescription] = [
         current_option_fn=lambda device: VS_TO_HA_HUMIDIFIER_NIGHT_LIGHT_LEVEL_MAP.get(
             device.state.nightlight_brightness
         ),
-        entity_category=EntityCategory.CONFIG,
     ),
     # night_light for air purifiers
     VeSyncSelectEntityDescription(
@@ -128,7 +127,6 @@ SELECT_DESCRIPTIONS: list[VeSyncSelectEntityDescription] = [
         exists_fn=lambda device: is_purifier(device) and device.supports_nightlight,
         select_option_fn=_toggle_purifier_nightlight,
         current_option_fn=lambda device: device.state.nightlight_status,
-        entity_category=EntityCategory.CONFIG,
     ),
     # auto_preference for air purifiers
     VeSyncSelectEntityDescription(
